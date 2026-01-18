@@ -1,7 +1,6 @@
 # 🚀 Startup Co-Founder Simulator
 **Powered by CrewAI + OpenAI**
 
-🌐 **[View Live Application](https://crewai-startup-co-founder-simulator.vercel.app)**
 
 > **Your AI co-founders, on demand. Describe your startup idea once. A crew of AI co-founders validates the market, architects the tech, and crafts your go-to-market plan—in minutes, not weeks.** ⚡
 
@@ -219,8 +218,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://crewai-startup-co-founder-simulator.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
